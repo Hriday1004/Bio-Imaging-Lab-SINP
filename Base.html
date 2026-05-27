@@ -1,0 +1,245 @@
+<index class="html">
+  <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bio-Imaging Lab @ SINP</title>
+    <meta name="description" content="Modern website for the Bio-Imaging Lab at Saha Institute of Nuclear Physics, Kolkata.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <canvas id="field" aria-hidden="true"></canvas>
+
+    <header class="site-header" data-reveal>
+      <a class="brand" href="#top" aria-label="Bio-Imaging Lab home">
+        <span class="brand-mark"></span>
+        <span>
+          <strong>Bio-Imaging Lab</strong>
+          <small>@ SINP</small>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#team">Team</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#team">Team</a>
+      <a href="#publications">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUB36mCKWDOeer62DkIh78KKQVnhejQARcbLc9Tr6xR2dG6WvbQCS5QQz5PQzI9YH1Tu6AuSiuuXx8otdLNt90RMXNQUGFsMyaWOsVrK1kU3G7f9DBlg3G48vglMk2AraOykup2oQWAi3ktlLEa2H2cMGl4lhRE81KCYgeL_vNl7E-M4II4jbHTGjnc=w2400" alt="">
+        </div>
+        <div class="hero-content" data-reveal>
+          <p class="eyebrow">Saha Institute of Nuclear Physics, Kolkata</p>
+          <h1>Bio-Imaging Lab @ SINP</h1>
+          <p class="hero-copy">
+            An interdisciplinary research group building spectroscopy and fluorescence microscopy instruments,
+            advancing super-resolution methods, and using them to probe transcription regulation at the nanoscale.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">Explore research</a>
+            <a class="button ghost" href="mailto:barun.maity@saha.ac.in">Contact the lab</a>
+          </div>
+        </div>
+        <aside class="hero-panel" data-reveal>
+          <div>
+            <span class="metric">5-25 nm</span>
+            <p>Localization precision targeted by PAINT-based super-resolution imaging.</p>
+          </div>
+          <div>
+            <span class="metric">3</span>
+            <p>Core directions: condensates, Peptide-PAINT, and protein binder design.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="intro section-wrap" data-reveal>
+        <div>
+          <p class="section-kicker">What We Do</p>
+          <h2>Microscopy engineering for difficult biological questions.</h2>
+        </div>
+        <p>
+          The lab constructs diverse spectroscopic and fluorescence microscopy imaging instruments, develops
+          super-resolution microscopy techniques, and applies them to questions in transcription regulation,
+          molecular interaction, biomolecular condensates, and pathological cell states.
+        </p>
+      </section>
+
+      <section class="section-wrap" id="research">
+        <div class="section-heading" data-reveal>
+          <p class="section-kicker">Research Areas</p>
+          <h2>From single molecules to nuclear organization.</h2>
+        </div>
+        <div class="research-grid">
+          <article class="research-card" data-reveal>
+            <span>01</span>
+            <h3>Oncogenic Fusion Proteins</h3>
+            <p>Investigating condensate formation by fusion transcription factors and their role in aberrant gene regulation.</p>
+          </article>
+          <article class="research-card" data-reveal>
+            <span>02</span>
+            <h3>Transcription Regulation</h3>
+            <p>Connecting nanoscale molecular interactions to enhancer assembly and transcriptional control in cells.</p>
+          </article>
+          <article class="research-card" data-reveal>
+            <span>03</span>
+            <h3>LLPS and Condensates</h3>
+            <p>Studying liquid-liquid phase separation and the architecture inside biomolecular condensates.</p>
+          </article>
+          <article class="research-card" data-reveal>
+            <span>04</span>
+            <h3>Fluorescence Methods</h3>
+            <p>Developing spectroscopy, TIRF, confocal, STORM, PALM, PAINT, and single-particle tracking workflows.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <div class="section-wrap">
+          <div class="section-heading light" data-reveal>
+            <p class="section-kicker">Active Projects</p>
+            <h2>Three engines of the lab.</h2>
+          </div>
+          <div class="project-stack">
+            <article class="project-item" data-reveal>
+              <div class="project-index">A</div>
+              <div>
+                <h3>Biomolecular condensates and oncogenic fusion transcription factors</h3>
+                <p>
+                  The lab combines in vitro and in-cell fluorescence spectroscopy, advanced microscopy,
+                  and biochemical assays to understand how fusion transcription factors form condensates
+                  and alter transcription.
+                </p>
+              </div>
+            </article>
+            <article class="project-item" data-reveal>
+              <div class="project-index">B</div>
+              <div>
+                <h3>Super-resolution microscopy based on Peptide-PAINT</h3>
+                <p>
+                  Peptide-PAINT enables live- and fixed-cell super-resolution imaging. The lab advances
+                  nanoscopic imaging with chemistry, machine-learning computation, and protein biophysics.
+                </p>
+              </div>
+            </article>
+            <article class="project-item" data-reveal>
+              <div class="project-index">C</div>
+              <div>
+                <h3>Highly specific protein binders</h3>
+                <p>
+                  To reduce linkage error and target proteins without accessible antibodies, the group
+                  designs compact protein binders using computational tools and validates them experimentally.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap split" id="team">
+        <div class="leader-card" data-reveal>
+          <p class="section-kicker">Principal Investigator</p>
+          <h2>Dr. Barun Kumar Maity</h2>
+          <p>Associate Professor 'E', Biophysical Sciences Group, Saha Institute of Nuclear Physics.</p>
+          <dl>
+            <div><dt>Ph.D.</dt><dd>Chemical Sciences, TIFR Mumbai</dd></div>
+            <div><dt>Postdoc</dt><dd>Caltech and University of Illinois Urbana-Champaign</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:barun.maity@saha.ac.in">barun.maity@saha.ac.in</a></dd></div>
+          </dl>
+        </div>
+        <div class="team-list" data-reveal>
+          <p class="section-kicker">Group Members</p>
+          <h2>People building the instruments and asking the questions.</h2>
+          <div class="people">
+            <article>
+              <h3>Dr. Devi Prasanna Behera</h3>
+              <p>Postdoctoral Researcher developing advanced super-resolution fluorescence microscopy techniques.</p>
+            </article>
+            <article>
+              <h3>Debarati Mazumder</h3>
+              <p>Ph.D. student investigating biomolecular condensate formation by oncogenic fusion proteins.</p>
+            </article>
+            <article>
+              <h3>Saptaki De</h3>
+              <p>Ph.D. student studying fusion-protein condensates and their role in transcriptional regulation.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap collaborators" data-reveal>
+        <p class="section-kicker">Collaborators</p>
+        <div class="collab-track">
+          <span>Prof. Padmaja Prasad Mishra</span>
+          <span>Prof. Krishnananda Chattopadhyay</span>
+          <span>Prof. Tapas Si</span>
+          <span>Prof. Chandan Kumar Ghosh</span>
+          <span>Dr. Janeka Gartia</span>
+        </div>
+      </section>
+
+      <section class="section-wrap" id="publications">
+        <div class="section-heading" data-reveal>
+          <p class="section-kicker">Selected Publications</p>
+          <h2>Recent work across condensates, PAINT, and biophysical imaging.</h2>
+        </div>
+        <div class="pub-list">
+          <article data-reveal>
+            <span>2025</span>
+            <h3>Combinational chemo-immunotherapy inhibits triple negative breast cancer metastasis</h3>
+            <p>ACS Applied Bio Materials, accepted.</p>
+          </article>
+          <article data-reveal>
+            <span>2023</span>
+            <h3>Peptide-PAINT using a transfected-docker enables live- and fixed-cell super-resolution imaging</h3>
+            <p>Small Methods, 7, 2201181.</p>
+          </article>
+          <article data-reveal>
+            <span>2023</span>
+            <h3>Hormone-induced enhancer assembly requires an optimal level of receptor multivalent interactions</h3>
+            <p>Molecular Cell, 83.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" data-reveal>
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2>Build, image, discover.</h2>
+          <p>Bio-Imaging Lab, Biophysical Sciences Group, Saha Institute of Nuclear Physics.</p>
+        </div>
+        <div class="contact-card">
+          <a href="mailto:barun.maity@saha.ac.in">barun.maity@saha.ac.in</a>
+          <p>1/AF Bidhannagar, Kolkata 700064, West Bengal, India</p>
+          <p>+91 7047639651</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Bio-Imaging Lab @ SINP</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+</index>
